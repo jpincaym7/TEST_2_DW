@@ -1,0 +1,15 @@
+{
+  "name": "api-videojuegos-graphql",
+  "version": "1.0.0",
+  "description": "API GraphQL de videojuegos (Estudio - Juego) con Apollo Server",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.11.0",
+    "graphql": "^16.9.0"
+  }
+}
